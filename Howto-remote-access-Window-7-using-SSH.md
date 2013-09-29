@@ -39,4 +39,4 @@ Finally click on *Select user* and add the user you want to enable.
 
 ###Connecting from Linux
 
-    rdesktop -u temp sw2002j.windows.chem.ucla.edu
+    rdesktop -u username remote_name_or_address
