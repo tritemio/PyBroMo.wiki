@@ -1,1 +1,1 @@
-Welcome to the PyBroMo wiki!
+Here we collect useful pages for **PyBroMo**.
