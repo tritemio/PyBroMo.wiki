@@ -1,11 +1,9 @@
 > *This page is part of [**PyBroMo**](http://tritemio.github.io/PyBroMo/)*
 
-This is a quick howto of how to setup an IPython cluster.
-For more info refer to the IPython documentation:
+This is a quick howto of how to setup an [IPython](http://ipython.org/) cluster.
+For more info see official IPython docs: [Using IPython for parallel computing](http://ipython.org/ipython-doc/dev/parallel/index.html).
 
- * [Using IPython for parallel computing](http://ipython.org/ipython-doc/dev/parallel/index.html)
-
-Before stating you need to install IPython. The easiest way is to get it through
+Before starting you need to install IPython. The easiest way is to get it through
 a scientific python distribution, like [Anaconda](https://store.continuum.io/cshop/anaconda/).
 
 ##Parallel computing on a single machine
@@ -127,6 +125,5 @@ profile folder.
 
 > **NOTE**: This trick is used by the **PyBroMo** notebooks so you don't need
 > to restart the notebook server after you launch the cluster.
-
 
 
