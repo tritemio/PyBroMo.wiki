@@ -24,8 +24,8 @@ Open a terminal (cmd.exe) and type:
 Reference from IPython docs:
 * [Starting the controller and engines on different hosts](http://ipython.org/ipython-doc/dev/parallel/parallel_process.html#starting-the-controller-and-engines-on-different-hosts)
 
-Here we configure 2 machines, one controller host that launch the simulation
-and one "slave" host that performs the computation. This procedure can be 
+Here we configure 2 machines, one **controller-host** that launch the simulation
+and one **slave-host** that performs the computation. This procedure can be 
 extended to multiple "slave" machine just repeating this same configuration.
 
 > **NOTE for Windows:**
@@ -33,7 +33,7 @@ extended to multiple "slave" machine just repeating this same configuration.
 
 ###Setup the controller
 
-Only the first time we need to create an ipython profile.
+Only the first time we need to create an IPython profile.
 
     ipython profile create --parallel --profile=parallel
 
