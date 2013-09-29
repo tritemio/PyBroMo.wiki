@@ -1,3 +1,5 @@
+> *This page is part of [**PyBroMo**](http://tritemio.github.io/PyBroMo/)*
+
 ##Introduction
 
 This is a quick howto of how to setup an IPython cluster.
@@ -130,7 +132,6 @@ profile folder.
 
 > **NOTE**: This trick is used by the **PyBroMo** notebooks so you don't need
 > to restart the notebook server after you launch the cluster.
-
 
 
 
