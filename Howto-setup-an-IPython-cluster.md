@@ -47,7 +47,7 @@ the controller:
 
     ipcontroller --profile=parallel --ip=169.232.130.141
 	
-(where you have to specify the controller ip address)
+where the address is the **controller ip address**.
 	
 This command creates a file `ipcontroller-engine.json` that contains
 the connection info that the other machines need in order to connect to the 
