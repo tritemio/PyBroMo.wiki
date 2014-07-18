@@ -1,4 +1,4 @@
-> *This page is part of [**PyBroMo**](http://tritemio.github.io/PyBroMo/)*
+> *This is a wiki page for the [**PyBroMo**](http://tritemio.github.io/PyBroMo/) software*
 
 This is a quick howto of how to setup an [IPython](http://ipython.org/) cluster.
 For more info see official IPython docs: [Using IPython for parallel computing](http://ipython.org/ipython-doc/dev/parallel/index.html).
