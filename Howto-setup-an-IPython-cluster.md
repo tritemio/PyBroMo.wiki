@@ -1,7 +1,7 @@
 > *This is a wiki page for the [**PyBroMo**](http://tritemio.github.io/PyBroMo/) software*
 
-This is a quick howto of how to setup an [IPython](http://ipython.org/) cluster.
-For more info see official IPython docs: [Using IPython for parallel computing](http://ipython.org/ipython-doc/dev/parallel/index.html).
+This is a quick howto on the setup of an [IPython](http://ipython.org/) cluster.
+For more info see the official IPython docs: [Using IPython for parallel computing](http://ipython.org/ipython-doc/dev/parallel/index.html).
 
 Before starting you need to install IPython. The easiest way is to get it through
 a scientific python distribution, like [Anaconda](https://store.continuum.io/cshop/anaconda/).
