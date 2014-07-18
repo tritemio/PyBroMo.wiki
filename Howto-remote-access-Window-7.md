@@ -1,4 +1,6 @@
-##Access Window 7 using SSH
+> *This is a wiki page for the [**PyBroMo**](http://tritemio.github.io/PyBroMo/) software*
+
+##Access Windows 7 using SSH
 
 It is possible to access a remote windows 7 machine (form Linux or any other OS)
 in order to launch the `ipengines` (IPython cluster) without the need to walk to the machine.
