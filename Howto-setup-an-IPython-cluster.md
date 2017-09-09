@@ -6,20 +6,20 @@ For more info see the official IPython docs: [Using IPython for parallel computi
 Before starting you need to install IPython. The easiest way is to get it through
 a scientific python distribution, like [Anaconda](https://store.continuum.io/cshop/anaconda/).
 
-##Parallel computing on a single machine
+## Parallel computing on a single machine
 
-###Method 1
+### Method 1
 
 Launch the notebook server and, from the cluster tab, start 4 engines.
 
-###Method 2
+### Method 2
 
 Open a terminal (cmd.exe) and type:
 
     ipcluster start -n 4
 
 
-##Parallel computing on many machines (Windows 7)
+## Parallel computing on many machines (Windows 7)
 
 Reference from IPython docs:
 * [Starting the controller and engines on different hosts](http://ipython.org/ipython-doc/dev/parallel/parallel_process.html#starting-the-controller-and-engines-on-different-hosts)
@@ -31,7 +31,7 @@ extended to multiple "slave" machine just repeating this same configuration.
 > **NOTE for Windows:**
 > All the commands must be pasted in a **cmd.exe** terminal.
 
-###Setup the controller
+### Setup the controller
 
 Only the first time we need to create an IPython profile.
 
@@ -59,7 +59,7 @@ To automate this step I like to link the IPython folder into a Dropbox folder
 so that all the configuration files are automatically copied/updated on 
 the different machines. 
 
-###Setup the "slave" machine
+### Setup the "slave" machine
 
 Also on the machine in which we run the computation it's useful to create
 a profile (only the first time), with the same command as before:
@@ -95,7 +95,7 @@ a second engine open a new terminal and type again the command, and so on.
 
 To add another machine for computation just repeat the previous steps.
 
-##Launching the simulation
+## Launching the simulation
 
 Once the cluster is started (either in a single machine or on multiple 
 machines) we are ready to launch a simulation.
